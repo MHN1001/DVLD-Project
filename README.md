@@ -18,7 +18,7 @@ The Presentation Layer is responsible for handling user interactions and connect
 
 - **Data Access Layer (DAL)**  
   - Handles database operations using **ADO.NET**  
-  - Executes stored procedures and SQL queries  
+  - Executes SQL queries directly (no stored procedures)  
 
 ---
 
@@ -36,7 +36,7 @@ The Presentation Layer is responsible for handling user interactions and connect
 
 - **C# / .NET (WinForms)**  
 - **ADO.NET** for database operations  
-- **SQL Server** (with stored procedures)  
+- **SQL Server** (inline SQL queries)  
 - **Guna UI2 Framework** for UI design  
 - **3-tier architecture** (PL, BL, DAL)  
 
