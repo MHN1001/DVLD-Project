@@ -1,0 +1,90 @@
+# =============================
+# Build output folders
+# =============================
+bin/
+obj/
+*/bin/
+*/obj/
+
+# =============================
+# Visual Studio caches and settings
+# =============================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# =============================
+# Rider caches (if used)
+# =============================
+.idea/
+*.ReSharper
+_ReSharper*/
+
+# =============================
+# NuGet packages
+# =============================
+*.nupkg
+packages/
+.nuget/
+
+# =============================
+# Logs and temp files
+# =============================
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# =============================
+# Publish / deployment
+# =============================
+publish/
+*.publish.xml
+
+# =============================
+# IIS / web deployment (if any)
+# =============================
+_UpgradeReport_Files/
+*_i.c
+*_i.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlh
+*.tli
+*.tmp_proj
+*.userprefs
+*.dbmdl
+
+# =============================
+# Local databases
+# =============================
+*.mdf
+*.ldf
+
+# =============================
+# Windows installer
+# =============================
+*.msi
+*.msm
+*.msp
+
+# =============================
+# VS Code settings (if used)
+# =============================
+.vscode/
+
+# =============================
+# Others
+# =============================
+*.vsix
+*.cache
